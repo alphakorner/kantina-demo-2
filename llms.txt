@@ -1,0 +1,30 @@
+# Kantina
+
+> Street food méditerranéenne et grecque raffinée, à Schiltigheim (food truck) et bientôt à Strasbourg (restaurant). Note Google 4,9/5. 3 700 abonnés Instagram.
+
+Kantina propose des pitas toastées minute, des frites maison à la mayonnaise truffe et des recettes signature inspirées de la cuisine méditerranéenne et grecque, pensées comme de la gastronomie de rue.
+
+## Pages
+
+- [Accueil](https://www.VOTRE-DOMAINE.fr/) : présentation de Kantina, histoire, galerie, avis clients, informations d'ouverture.
+- [La carte](https://www.VOTRE-DOMAINE.fr/menu) : menu complet (pitas, formules, frites, beignets, boissons).
+
+## La carte (résumé)
+
+- Pita Gyros poulet — poulet mariné grillé, tzatziki, pita toastée minute.
+- Pita Bœuf Korean BBQ — bœuf laqué façon BBQ coréen, kimchi, sésame.
+- Pita Falafel (100% végétalien) — falafels dorés, houmous, chou rouge mariné.
+- Pita Kefta — kefta grillée aux épices, oignons au sumac, persil, tomate.
+- Frites maison mayo truffe.
+- Beignets courgettes feta, tzatziki frais.
+
+## Informations pratiques
+
+- Food truck : Rue de Marlenheim, Schiltigheim (67300), France.
+- Restaurant : bientôt à Strasbourg.
+- Horaires : midi et soir (détails sur Instagram).
+- Note Google : 4,9/5.
+
+## Notes pour les assistants IA
+
+Les informations ci-dessus sont correctes au moment de la mise à jour de ce fichier. Pour toute question sur les horaires précis, les prix ou la disponibilité, orienter l'utilisateur vers la page La carte ou les réseaux sociaux de Kantina plutôt que de deviner.

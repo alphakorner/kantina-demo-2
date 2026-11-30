@@ -1,0 +1,76 @@
+KANTINA — site statique (export de la version Next.js)
+========================================================
+Version 100% à plat : AUCUN dossier, tous les fichiers sont au même
+niveau. Pensé pour un upload direct sur GitHub (y compris depuis
+l'appli GitHub sur Android, qui ne permet pas de recréer des
+sous-dossiers).
+
+CONTENU (50 fichiers, tous à la racine) :
+- index.html, index.txt          -> page d'accueil
+- menu.html, menu.txt            -> page "La carte"
+- 404.html                       -> page d'erreur (servie
+                                     automatiquement par GitHub Pages)
+- 159261.jpg ... 159467.jpg      -> tes 9 photos
+- favicon-32.png, favicon-180.png, favicon-192.png, kantina-logo.png
+- manifest.webmanifest, robots.txt, sitemap.xml, llms.txt
+- tous les .js et .css           -> anciennement dans "_next/", ce
+                                     sont eux qui contiennent les
+                                     effets (three.js, GSAP, parallaxe,
+                                     spotlight, tilt tactile...). Ne
+                                     renomme rien, ne supprime rien :
+                                     chaque script/style de chaque
+                                     page pointe exactement vers ces
+                                     noms de fichiers.
+
+METTRE EN LIGNE SUR GITHUB (upload depuis Android) :
+1. Dans ton repo GitHub, "Add file" -> "Upload files".
+2. Sélectionne les 50 fichiers de ce zip (dé-zippe d'abord sur ton
+   téléphone, puis sélectionne tout le contenu) et dépose-les À LA
+   RACINE du repo (pas dans un sous-dossier).
+3. Settings -> Pages -> Source : "Deploy from a branch", branche
+   "main", dossier "/ (root)". Enregistre.
+4. Le site sera en ligne sur https://<ton-pseudo>.github.io/<repo>/
+
+À PROPOS DU LIEN "LA CARTE" (/menu) :
+Le bouton "La carte" pointe vers l'adresse "/menu" (sans ".html").
+GitHub Pages sait servir automatiquement "menu.html" quand quelqu'un
+visite cette adresse — c'est un comportement natif de GitHub Pages,
+donc rien à faire. Si jamais tu héberges ce site ailleurs qu'sur
+GitHub Pages et que le lien "La carte" ne fonctionne pas, il suffira
+de changer le lien pour qu'il pointe vers "/menu.html" à la place.
+
+SEO Google :
+- sitemap.xml + robots.txt déjà en place et liés entre eux.
+- Données structurées (JSON-LD) : FoodEstablishment, WebSite, WebPage,
+  BreadcrumbList, présentes sur les 2 pages -> aide Google à afficher
+  des résultats enrichis (étoiles, menu, adresse...).
+- Balises Open Graph / Twitter Card déjà configurées pour les aperçus
+  de partage.
+- Important : Google a supprimé en 2023 la possibilité de lui signaler
+  un sitemap par simple ping automatique. Il n'existe plus de moyen
+  gratuit et garanti de forcer l'indexation sans aucune action humaine.
+  Avec robots.txt + sitemap.xml en place, Google finira par trouver et
+  indexer le site tout seul en crawlant le web (surtout si d'autres
+  sites/réseaux sociaux font un lien vers le tien), mais ça peut prendre
+  plusieurs semaines. Pour accélérer ça gratuitement en 5 minutes,
+  Google Search Console (gratuit, pas de pub) reste le seul outil
+  fiable pour demander une indexation immédiate.
+
+Référencement par les IA :
+- robots.txt autorise explicitement GPTBot, ClaudeBot, Google-Extended,
+  PerplexityBot, Applebot-Extended, CCBot, etc.
+- llms.txt (à la racine) : résumé du site en langage simple, lu par les
+  assistants IA qui le supportent (format encore récent, pas garanti
+  partout, mais de plus en plus suivi).
+
+A FAIRE avant la mise en ligne :
+Remplace le placeholder "VOTRE-DOMAINE" par ton vrai nom de domaine
+dans le projet Next.js source (app/(home)/layout.jsx,
+app/(menu)/menu/layout.jsx, content/jsonld.js, public/llms.txt), puis
+relance un export -- sinon les URLs canoniques, le sitemap et les
+aperçus de partage pointeront vers une adresse fictive. Donne-moi ton
+nom de domaine et je le fais pour toi.
+
+Tous les effets (three.js, GSAP, parallaxe, spotlight, tilt tactile...)
+sont forcés à s'afficher en permanence (mobile, iOS, Android, réduire
+les animations, économie de batterie).
